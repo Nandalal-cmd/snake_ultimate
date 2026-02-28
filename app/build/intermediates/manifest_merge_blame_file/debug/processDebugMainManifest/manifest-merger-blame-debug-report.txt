@@ -1,0 +1,88 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.snakeultimate"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:3:5-67
+11-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:3:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.9.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.snakeultimate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.9.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.9.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.snakeultimate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.9.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.9.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:4:5-20:19
+20        android:allowBackup="true"
+20-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:5:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.9.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="true"
+24        android:hardwareAccelerated="true"
+24-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:9:9-43
+25        android:icon="@drawable/ic_snake"
+25-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:6:9-42
+26        android:label="@string/app_name"
+26-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:7:9-41
+27        android:testOnly="true"
+28        android:theme="@style/AppTheme" >
+28-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:8:9-40
+29        <activity
+29-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:10:9-19:20
+30            android:name="com.snakeultimate.MainActivity"
+30-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:11:13-41
+31            android:configChanges="orientation|screenSize|keyboardHidden"
+31-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:14:13-74
+32            android:exported="true"
+32-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:12:13-36
+33            android:screenOrientation="portrait" >
+33-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:13:13-49
+34            <intent-filter>
+34-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:15:13-18:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:16:17-69
+35-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:16:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:17:17-77
+37-->D:\SnakeUltimate_FIXED\SnakeFix\app\src\main\AndroidManifest.xml:17:27-74
+38            </intent-filter>
+39        </activity>
+40
+41        <provider
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+42            android:name="androidx.startup.InitializationProvider"
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+43            android:authorities="com.snakeultimate.androidx-startup"
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+44            android:exported="false" >
+44-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+45            <meta-data
+45-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+46                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+46-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+47                android:value="androidx.startup" />
+47-->[androidx.emoji2:emoji2:1.2.0] C:\Users\nandalal\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+48            <meta-data
+48-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\nandalal\.gradle\caches\8.13\transforms\279af7dcfba2409b9faa8b0c83df5340\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+49                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+49-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\nandalal\.gradle\caches\8.13\transforms\279af7dcfba2409b9faa8b0c83df5340\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+50                android:value="androidx.startup" />
+50-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\nandalal\.gradle\caches\8.13\transforms\279af7dcfba2409b9faa8b0c83df5340\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+51        </provider>
+52    </application>
+53
+54</manifest>

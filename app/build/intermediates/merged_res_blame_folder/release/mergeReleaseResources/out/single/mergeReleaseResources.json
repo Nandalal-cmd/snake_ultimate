@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.snakeultimate.app-release-20:/drawable_ic_snake.xml.flat",
+        "source": "com.snakeultimate.app-main-21:/drawable/ic_snake.xml"
+    },
+    {
+        "merged": "com.snakeultimate.app-release-20:/layout_activity_main.xml.flat",
+        "source": "com.snakeultimate.app-main-21:/layout/activity_main.xml"
+    }
+]
